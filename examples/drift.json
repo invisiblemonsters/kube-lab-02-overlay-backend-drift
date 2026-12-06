@@ -1,0 +1,8 @@
+{
+  "production": {
+    "directory": "overlays/production-drift",
+    "namespace": "production",
+    "service": "prod-storefront",
+    "deployments": ["prod-storefront-stable"]
+  }
+}

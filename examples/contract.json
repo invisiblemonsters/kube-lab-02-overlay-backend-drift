@@ -1,0 +1,20 @@
+{
+  "base": {
+    "directory": "base",
+    "namespace": "default",
+    "service": "storefront",
+    "deployments": ["storefront-stable"]
+  },
+  "staging": {
+    "directory": "overlays/staging",
+    "namespace": "staging",
+    "service": "stage-storefront",
+    "deployments": ["stage-storefront-stable", "stage-storefront-preview"]
+  },
+  "production": {
+    "directory": "overlays/production",
+    "namespace": "production",
+    "service": "prod-storefront",
+    "deployments": ["prod-storefront-stable"]
+  }
+}
